@@ -5,7 +5,7 @@ public class practice10{
         System.out.print("Enter purchase amount:");
         double purchase = sc.nextInt();
         System.out.print("Enter membership type(Premium/Regular):");
-        String membership = sc.nextLine();
+        String membership = sc.next();
         if (purchase >= 5000){
            if (membership == "Premium"){
                 System.out.println("You get 20% discount"+ purchase/100*20);
